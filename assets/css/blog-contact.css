@@ -1,0 +1,112 @@
+/* Blog Contact */
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: 14px;
+}
+
+.post {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+  padding: 0;
+  min-width: 0;
+}
+
+.post:hover {
+  border-color: var(--accent);
+}
+
+.post-art {
+  height: 210px;
+  padding: 23px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: linear-gradient(135deg,#594078,#241b34);
+  color: #eadbff;
+}
+
+.post:nth-child(2) .post-art {
+  background: linear-gradient(135deg,#253f36,#1a2424);
+  color: #c3e9b9;
+}
+
+.post:nth-child(3) .post-art {
+  background: linear-gradient(135deg,#56334c,#251c2a);
+  color: #f3c1dc;
+}
+
+.post-art strong {
+  font: italic clamp(40px,6vw,75px)/.95 var(--serif);
+  letter-spacing: -.07em;
+}
+
+.post-body {
+  padding: 22px;
+  flex: 1;
+}
+
+.post-body h3 {
+  font-size: 26px;
+  margin: 10px 0;
+}
+
+.post-body p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.post-body .mono {
+  color: var(--accent);
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.contact-panel {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 28px;
+  background: var(--panel);
+}
+
+.contact-panel h3 {
+  font-size: 29px;
+  margin-bottom: 15px;
+}
+
+.contact-panel p {
+  color: var(--muted);
+}
+
+form label {
+  display: block;
+  font: 12px var(--mono);
+  color: var(--muted);
+  margin: 0 0 14px;
+}
+
+form input,form textarea {
+  display: block;
+  width: 100%;
+  background: #100e17;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 12px;
+  margin-top: 8px;
+  outline: none;
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}

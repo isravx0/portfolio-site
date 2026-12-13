@@ -1,0 +1,24 @@
+/* Typography */
+
+.page-intro h1, .section-head h2, .section h2:not(.os-profile h2), .subhead {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -.055em;
+  line-height: 1.06;
+}
+
+.page-intro h1 em, .section h2 em, .section-head h2 em, .hero h1 em {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: inherit;
+}
+
+.subhead {
+  font-size: clamp(30px, 4vw, 46px);
+}
+
+.hero h1 em {
+  text-shadow: none;
+}

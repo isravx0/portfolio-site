@@ -1,0 +1,148 @@
+/* Responsive */
+
+@media(max-width:1000px) {
+  .hero-layout {
+    gap: 30px;
+    min-height: auto;
+  }
+  .hero h1 {
+    font-size: clamp(48px,7vw,74px);
+  }
+  .skills-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+  .ide-body {
+    grid-template-columns: 42px 205px minmax(0,1fr);
+  }
+  .project-top {
+    height: 230px;
+  }
+  .profile-main {
+    min-height: 270px;
+  }
+}
+
+@media(max-width:740px) {
+  .navwrap {
+    flex-wrap: wrap;
+    gap: 0;
+    min-height: 70px;
+    padding-top: 12px;
+    padding-bottom: 8px;
+  }
+  .navwrap nav {
+    order: 3;
+    flex: 0 0 100%;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 8px;
+    font-size: 12px;
+  }
+  .nav-end .outline {
+    display: none;
+  }
+  .hero-layout {
+    grid-template-columns: 1fr;
+    padding-block: 55px 28px;
+  }
+  .hero h1 {
+    font-size: clamp(53px,11vw,79px);
+  }
+  .profile-main {
+    min-height: 250px;
+  }
+  .profile-main:before {
+    font-size: 240px;
+  }
+  .hero-foot {
+    font-size: 9px;
+  }
+  .section {
+    padding-block: 55px;
+  }
+  .section-head {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .project {
+    flex-basis: 80%;
+  }
+  .project-top {
+    height: 230px;
+  }
+  .personal-content,.about-layout,.contact-layout,.blog-grid {
+    grid-template-columns: 1fr;
+  }
+  .page-intro {
+    padding-top: 48px;
+  }
+  .page-intro h1 {
+    font-size: clamp(53px,12vw,82px);
+  }
+  .ide-body {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+  .activity {
+    display: none;
+  }
+  .explorer {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    padding: 12px;
+  }
+  .filetree {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3px;
+  }
+  .tree-folder {
+    grid-column: 1/-1;
+  }
+  .file {
+    font-size: 10px;
+    padding: 8px 5px;
+  }
+  .editor-content {
+    padding: 20px;
+  }
+  .editor-art .project-top {
+    height: 230px;
+  }
+  .editor-art .project-art>* {
+    scale: 1;
+  }
+  .timeline-row {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+  .cert-grid {
+    grid-template-columns: 1fr;
+  }
+  .skills-grid {
+    gap: 8px;
+  }
+  .skill {
+    padding: 14px;
+  }
+  .work-foot .mono {
+    display: none;
+  }
+  .footer-inner {
+    font-size: 12px;
+  }
+  .post-art {
+    height: 170px;
+  }
+  .profile-bottom .p-tile {
+    min-height: 105px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation: none!important;
+    scroll-behavior: auto!important;
+    transition: none!important;
+  }
+}

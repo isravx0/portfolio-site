@@ -1,0 +1,3 @@
+import { $ } from '../core/dom.js';
+const skills = [['Frontend', ['Vue.js', 'React', 'JavaScript', 'TypeScript', 'HTML / CSS', 'Bootstrap']], ['Backend', ['PHP', 'CodeIgniter 4', 'Laravel', 'Node.js', 'C# / .NET', 'REST APIs']], ['Data & mobile', ['MySQL', 'Python', 'Data modelling', 'Ionic', 'Capacitor']], ['Workflow', ['Git / GitHub', 'Scrum', 'ERD', 'API integration', 'Testing']]];
+$('#skills').innerHTML = skills.map(([name, tags], i) => `<article class="skill"><span class="mono muted">0${i + 1} / STACK</span><h3>${name}</h3><div class="tags">${tags.map(t => `<span class="tag">${t}</span>`).join('')}</div></article>`).join('');
