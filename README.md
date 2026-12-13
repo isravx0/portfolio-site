@@ -1,34 +1,45 @@
-# Israa Almahmoud — Interactive Portfolio
+# ISRAA.OS — Portfolio
 
-HTML, CSS and JavaScript. No build step, backend or API keys required. Open `index.html` directly in a browser, or run `python -m http.server 8085 --bind 127.0.0.1` and visit http://127.0.0.1:8085.
+Clean static frontend based on the approved V6 design. No framework, bundler or runtime dependency is required. The root `index.html` is the single entry point; the five views use hash routing so direct links work with GitHub Pages.
 
-## Projects
+## Run locally
 
-The homepage opens with the developer introduction and original code card. The collection contains VYRO, Mochi’s Garden, Nexora, Monvex Mobile, Monvex Web, Bloomly and JARVIS. Python projects are excluded. Existing case studies are retained. Each collection project has a dedicated detail page.
+From this directory, open with VS Code Live Server, or run:
 
-## Mini apps
+```sh
+python -m http.server 8000
+```
 
-“Try the mini app” opens a keyboard-accessible dialog. Demos reset when closed and use sample data:
+Open http://localhost:8000. Use a local HTTP server (ES modules are not reliably supported via `file://`).
 
-- VYRO: choose exercises, log weights and reps, remove sets, inspect volume, finish a workout. Uses exercise illustrations from the original project.
-- Nexora: create, complete, filter and delete tasks.
-- Monvex: add income and expenses, remove transactions and review updated balances.
-- Bloomly: track habits across a week.
-- Mochi’s Garden: move with arrows or buttons, collect carrots and decorate.
-- JARVIS: clearly labelled scripted chat; no live AI or microphone.
-- Movies: search fictional titles and toggle favorites.
-- Solar: adjust panels, power and sun hours for an illustrative calculation.
+## Structure
 
-## Languages
+- `index.html`: semantic markup for Home, About, Projects, Blog and Contact.
+- `assets/css/`: styles by feature, loaded in deliberate cascade order by `main.css`.
+- `assets/js/main.js`: application entry point.
+- `assets/js/core/`: DOM helpers, motion preferences and hash router.
+- `assets/js/data/`: named project records and separate local artwork templates.
+- `assets/js/components/`: reusable project rendering.
+- `assets/js/features/`: carousel, inventory, skills, blog and desktop window management.
+- `assets/js/features/mini-apps/`: individual workout, garden, task, budget and terminal demos.
+- `tests/`: dependency-free automated checks, using the Node.js test runner.
+- `assets/images/profile/`: approved portrait, extracted from the original embedded image without recompression.
 
-NL, EN and Arabic are available in the navigation. Dutch is the default. The preference is stored when storage is available and carried in internal links. Arabic uses RTL layout. Ordinary scripts allow translations to work when opening the HTML file directly.
+## Automated checks
 
-Descriptions are based on local project documentation. Visuals and demos are portfolio interpretations, not screenshots or full copies of the applications. The assistant has no verified repository URL. The existing custom domain is configured in CNAME.
+With Node.js 20+ installed, run `npm test` from the project directory. No `npm install` is needed. The checks cover the project catalog, HTML escaping, garden movement, local assets, form configuration and module syntax/import paths.
 
-## Themes
+Seven tests passed in the refactor environment. Browser navigation was blocked by the environment, so visual and full interaction checks still need to be done in Live Server.
 
-The navigation switch selects Cyber (dark) or Princess (light). The choice is saved locally and carried in internal links. `?theme=light` and `?theme=dark` select a theme explicitly; earlier `princess.html` and `?theme=princess` links remain compatible.
+## Maintenance
 
-## Publishing updates
+Add projects in `assets/js/data/projects.js` and corresponding artwork in `project-art.js`. Update static page copy in `index.html`; each view is identified by its section ID. Edit the appropriate feature stylesheet or JS module. The project thumbnail uses `.garden-preview` and the playable grid uses `.garden-board` so their styles do not conflict. Keep the stylesheet import order intact to preserve the original appearance. Mini apps are illustrative demos, not production applications. Blog entries are draft ideas.
 
-After changing CSS or JavaScript, run `python tools/version-assets.py`, then upload the updated HTML, CSS, JavaScript, and images together. Asset URLs include a content version so browsers fetch updated styles instead of mixing a new page with an old stylesheet.
+## Contact
+
+The existing Formspree POST action and original name, email, subject, message and `_subject` fields are preserved. No mailto fallback, private credentials or new email service. Test delivery yourself before deploying; no real submission was made during refactoring.
+
+## Deploy to the existing repository
+
+Create a redesign branch first. Copy `index.html`, `assets/`, `tests/`, `package.json`, `.editorconfig` and this README into the existing repository root (merge README content if needed). Keep `CNAME`, existing project pages, images and deployment configuration. Do not copy the older `portfolio-os-*` files; the new entry point no longer references them. Existing localization and individual project detail pages have not been integrated into the new design. Review those separately before replacing the live website. No changes were pushed to GitHub.
+

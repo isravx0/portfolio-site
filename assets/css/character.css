@@ -1,0 +1,60 @@
+.os-profile {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: linear-gradient(155deg,#d9c5ff,#ad96df);
+}
+
+.character-art {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  margin: 12px 0 6px;
+  border-radius: 9px;
+  overflow: hidden;
+  border: 1px solid #ffffff65;
+  background: #24172d;
+  box-shadow: 0 6px 18px #24172d35;
+  aspect-ratio: 1/1;
+}
+
+.character-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform .6s ease;
+}
+
+.character-art:hover img {
+  transform: scale(1.035);
+}
+
+.os-profile h2,.os-profile p,.os-profile .profile-link,.os-profile .player-tag {
+  position: relative;
+  z-index: 2;
+}
+
+.os-code {
+  align-self: stretch;
+}
+
+.os-code-foot {
+  margin-top: auto;
+}
+
+@media(max-width:520px) {
+  .character-art {
+    max-width: 260px;
+    align-self: center;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .character-art img {
+    transition: none;
+  }
+  .character-art:hover img {
+    transform: none;
+  }
+}

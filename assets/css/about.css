@@ -1,0 +1,106 @@
+/* About */
+
+.about-layout {
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  gap: 24px;
+}
+
+.bio {
+  padding: 30px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.bio p {
+  color: var(--muted);
+  margin: 16px 0;
+}
+
+.bio p:first-child {
+  color: var(--ink);
+  font-size: 25px;
+  line-height: 1.4;
+  letter-spacing: -.04em;
+}
+
+.bio .signature {
+  font: italic 36px var(--serif);
+  color: var(--accent);
+}
+
+.about-note {
+  background: #d9c9ee;
+  color: #2d203d;
+  border-radius: 12px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.about-note h3 {
+  font-size: clamp(36px,5vw,62px);
+}
+
+.subhead {
+  margin: 65px 0 24px;
+  font-size: 35px;
+}
+
+.timeline {
+  border-top: 1px solid var(--line);
+}
+
+.timeline-row {
+  display: grid;
+  grid-template-columns: 145px 1.1fr 1fr;
+  gap: 20px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--line);
+  align-items: center;
+}
+
+.timeline-row h3 {
+  font-size: 23px;
+}
+
+.timeline-row p {
+  color: var(--muted);
+}
+
+.skills-grid,.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 12px;
+}
+
+.skill,.cert {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.skill h3,.cert h3 {
+  font-size: 21px;
+  margin: 12px 0;
+}
+
+.skill .tags {
+  margin-bottom: 0;
+}
+
+.cert-grid {
+  grid-template-columns: repeat(2,1fr);
+}
+
+.cert p {
+  color: var(--muted);
+}
+
+.cert .mono {
+  color: var(--accent);
+}
